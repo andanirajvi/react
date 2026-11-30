@@ -1,0 +1,152 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  padding: 20px 40px;
+  border-bottom: 1px solid #ddd;
+  margin-left: 220px;
+}
+
+nav h2 {
+  color: #1769aa;
+  margin-right: auto;
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+}
+
+nav a:hover {
+  color: blue;
+}
+
+/* Home */
+
+.home {
+  text-align: center;
+  padding: 150px 20px;
+  background: #eee;
+  margin-left: 220px;
+}
+
+.home h1 {
+  font-size: 45px;
+}
+
+.home h2 {
+  margin: 20px;
+}
+
+.home a {
+  display: inline-block;
+  background: #1769aa;
+  color: white;
+  padding: 15px 25px;
+  text-decoration: none;
+}
+
+/* Sidebar */
+
+.sidebar {
+  position: fixed;
+  left: 20px;
+  top: 120px;
+  width: 180px;
+  background: white;
+  border: 1px solid #ddd;
+  padding: 15px;
+}
+
+.sidebar h2 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.sidebar p {
+  padding: 15px;
+  border: 1px solid #ddd;
+  margin: 10px 0;
+  text-align: center;
+  cursor: pointer;
+}
+
+.sidebar p:hover {
+  background: #1769aa;
+  color: white;
+}
+
+/* Models */
+
+.models {
+  padding: 50px 30px;
+  margin-left: 220px;
+}
+
+.models h1 {
+  margin-bottom: 30px;
+}
+
+.cars {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.hero {
+  width: 30%;
+  border: 1px solid #ddd;
+  margin: 10px;
+  padding: 15px;
+}
+
+.hero img {
+  width: 100%;
+  height: 180px;
+}
+
+.hero h2 {
+  margin-bottom: 10px;
+}
+
+/* About */
+
+.about {
+  text-align: center;
+  padding: 100px 20px;
+  background: #eee;
+  margin-left: 220px;
+}
+
+.about p {
+  margin: 15px;
+}
+
+/* Contact */
+
+.contact {
+  text-align: center;
+  padding: 70px 20px;
+  margin-left: 220px;
+}
+
+.contact textarea {
+  display: block;
+  width: 300px;
+  padding: 12px;
+  margin: 15px auto;
+}
+
+.contact button {
+  padding: 12px 30px;
+  background: #1769aa;
+  color: white;
+  cursor: pointer;
+}
+
