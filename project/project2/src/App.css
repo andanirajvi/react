@@ -1,0 +1,75 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  scroll-behavior: smooth;
+}
+
+.slider-img {
+  height: 550px;
+  object-fit: cover;
+  filter: brightness(60%);
+}
+
+.carousel-caption {
+  bottom: 150px;
+}
+
+.carousel-caption h1 {
+  font-size: 45px;
+  font-weight: bold;
+}
+
+.card {
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+footer i {
+  font-size: 25px;
+}
+
+footer a {
+  text-decoration: none;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.footer-links a {
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: #0d6efd !important;
+}
+
+footer i {
+  font-size: 25px;
+}
+
+footer a {
+  text-decoration: none;
+}
+@media (max-width: 768px) {
+  .slider-img {
+    height: 350px;
+  }
+
+  .carousel-caption {
+    bottom: 50px;
+  }
+
+  .carousel-caption h1 {
+    font-size: 25px;
+  }
+}

@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>exam2</title>
+    <style>
+        body{
+            background-color: #f8f9fa;
+        }
+        .navbar{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            background-color: #ffffff;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        .navbar .brand{
+            font-size: 1.25rem;
+            font-weight: bold;
+            color: #111827;
+        }
+        .navbar .nav-links{
+            display: flex;
+            gap: 30px;
+        }
+        .navbar .nav-links a{
+            text-decoration: none;
+            color: #6b7280;
+            font-size: 0.95rem;
+            font-weight: 500;
+        }
+        .navbar .actions{
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        .navbar .cart-icon{
+            font-size: 1.2rem;
+            color: #6b7280;
+        }
+        .navbar .book-btn{
+            background-color: #ef4444;
+            color: #ffffff;
+            padding: 8px 18px;
+            border: none;
+            border-radius: 4px;
+            font-weight: 500;
+            cursor: pointer;
+        }
+        .hero{
+             
+            text-align: center;
+            padding: 80px 20px;
+            background-color: #ffffff;
+        }
+        .hero h1{
+            font-size: 2.5rem;
+            color: #111827;
+            margin-bottom: 10px;
+        }
+        .hero p{
+            font-size: 1.1rem;
+            color: #6b7280;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .container{
+            width: 90%;
+            margin: auto;
+        }
+        .popular-rooms{
+            text-align: center;
+            padding: 20px;
+        }
+        .rooms-grid{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        .room-card{
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            width: 200px;
+            margin: 10px;
+            padding: 10px;
+            text-align: left;
+        }
+        .room-card img{
+            width: 100%;
+            border-radius: 8px;
+        }
+        .book-btn{
+            background: #ff5a5f;
+            color: white;
+            border: none;
+            padding: 8px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .footer{
+            background: #222;
+            color: white;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+        }
+        .footer-section{
+            width: 30%;
+        }
+        .footer a{
+            color: white;
+            text-decoration: none;
+            display: block;
+            margin: 5px 0;
+        }
+        .social{
+            display: flex;
+            flex-wrap: wrap;
+        }
+        .social img{
+            width: 50%;
+            padding: 5px;
+        }
+        .subscribe{
+            display: flex;
+           
+            
+        }
+        .subscribe input{
+            flex: 1;
+            padding: 8px;
+        }
+        .subscribe button{
+            background: #ff5a5f;
+            color: white;
+            border: none;
+            padding: 8px;
+        }
+        .gallery-images{
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            border-radius: 5px;
+        }
+        footer{
+            text-align: center;
+            padding: 10px;
+            font-size: 0.8rem;
+            color: #aaa;
+        }
+        @media (min-width:992px) {
+            .rooms-grid{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        }
+        @media (max-width:678px) {
+            .navbar{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            background-color: #ccc;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        }
+        @media (mix-width:576px)and (max-width:1621px){
+            .hero{
+             
+            text-align: center;
+            padding: 80px 20px;
+            background-color: #ccc;
+        }
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <div class="brand">Rental X</div>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Blog</a>
+            <a href="#">Resources</a>
+        </div>
+        <div class="actions">
+            <span class="cart-icon">&#128722;</span>
+            <button class="book-btn">Book Now</button>
+        </div>
+    </div>
+    <div class="hero">
+        <h1>Rooms with WiFi</h1>
+        <p>Find the perfect cabin for your next getaway with high-speed WiFi and premium comfort.</p>
+    </div>
+    <div class="popular-rooms">
+        <h2>Popular Rooms</h2>
+        <div class="rooms-grid">
+            <div class="room-card">
+                <img height="100px" src="https://media-cdn.tripadvisor.com/media/photo-s/16/a9/12/57/rustic-duplex-balcony.jpg" alt="Duplex Rustic Cabin">
+                <h4>Duplex Rustic Cabin</h4>
+                <p>Cozy wooden cabin surrounded by nature. Perfect for small families.</p>
+                <p>4 Guests . 2 Rooms</p>
+                <p><strong>$120/night</strong></p>
+                <button class="book-btn">Book Now</button>
+            </div>
+
+            <div class="room-card">
+                <img height="100px" src="https://canyonlakeviewresort.com/wp-content/uploads/2024/09/CABIN-LARGE-4-DINING-scaled.jpg" alt="Lakeview Premium Cabin">
+                <h4>Lakeview Premium Cabin</h4>
+                <p>Beautiful cabin beside the lake with scenic views.</p>
+                <p>6 Guests . 3 Rooms</p>
+                <p><strong>$180/night</strong></p>
+                <button class="book-btn">Book Now</button>
+            </div>
+
+            <div class="room-card">
+                <img height="100px" src="https://media.vrbo.com/lodging/97000000/96430000/96429000/96428943/f3253423.jpg?impolicy=resizecrop&rw=575&rh=575&ra=fill>">
+                <h4>Mountain Sunset Cabin</h4>
+                <p>Enjoy mountain views and peaceful evenings with warm lighting.</p>
+                <p>5 Guests . 2 Rooms</p>
+                <p><strong>$160/night</strong></p>
+                <button class="book-btn">Book Now</button>
+            </div>
+
+            <div class="room-card">
+                <img height="100px" src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0b/a7/e9/65/wilderness-cabin.jpg?w=900&h=500&s=1" alt="Luxury Forest Cabin">
+                <h4>Luxury Forest Cabin</h4>
+                <p>Premium cabin with wooden interior and outdoor sitting area.</p>
+                <p>7 Guests . 4 Rooms</p>
+                <p><strong>$250/night</strong></p>
+                <button class="book-btn">Book Now</button>
+            </div>
+            
+            <div class="room-card">
+                <img height="100px" src="https://i.pinimg.com/236x/a7/22/a5/a722a5b10b9cf4d19d8720912dba5924.jpg" alt="Small Cozy Cabin">
+                <h4>Small Cozy Cabin</h4>
+                <p>Perfect for couples. Small, warm and budget-friendly.</p>
+                <p>2 Guests . 1 Rooms</p>
+                <p><strong>$90/night</strong></p>
+                <button class="book-btn">Book Now</button>
+            </div>
+
+            <div class="room-card">
+                <img height="100px" src="https://media.istockphoto.com/id/1363024022/photo/young-woman-relaxing-in-a-beautiful-sunset-setting.jpg?s=612x612&w=0&k=20&c=ANygoNv4P6mHNnsVLggpGt3mUj8gdDs60SbKjNYH-XM=" alt="Premium Family Cabin">
+                <h4>Premium Family Cabin</h4>
+                <p>Perfect for couples. Small, warm and budget-friendly.</p>
+                <p>2 Guests . 1 Rooms</p>
+                <p><strong>$90/night</strong></p>
+                <button class="book-btn">Book Now</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="footer-section">
+            <h3>Rental X</h3>
+            <p>Your trusted cabin booking platform offering luxury, comfort, and beautiful nature views.</p>
+            
+        </div>
+        <div class="footer-section">
+            <h4>Pages</h4>
+            <a href="#">Resources</a>
+            <a href="#">About</a>
+            <a href="#">Blog</a>
+            <a href="#">Resources</a>
+        </div>
+        <div class="footer-section">
+            <h4>Utility Pages</h4>
+            <a href="#">Contact Us</a>
+            <h4>Instragram</h4>
+                <div class="gallery-images">
+                <img height="100px" src="https://media-cdn.tripadvisor.com/media/photo-s/16/a9/12/57/rustic-duplex-balcony.jpg" alt="post1">
+                <img height="100px" src="https://canyonlakeviewresort.com/wp-content/uploads/2024/09/CABIN-LARGE-4-DINING-scaled.jpg" alt="post2">
+                <img height="100px" src="https://media.vrbo.com/lodging/97000000/96430000/96429000/96428943/f3253423.jpg?impolicy=resizecrop&rw=575&rh=575&ra=fill" alt="post3">
+                <img height="85px" src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0b/a7/e9/65/wilderness-cabin.jpg?w=900&h=500&s=1" alt="post4">
+            </div>
+            <div class="subscribe">
+                <input type="email" placeholder="Your Email">
+                <button>Subscribe</button>
+            </div>
+            
+        </div>
+       
+    </div>
+    <div class="footer">
+        <div class="footer-section"><hr>
+    <footer >&copy;2025 Rental X. All Rights Reserved.</footer>
+    
+</body>
+</html>
